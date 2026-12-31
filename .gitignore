@@ -1,0 +1,23 @@
+# Object files and other compiler output
+*.o
+*.exe
+*.dSYM/
+
+# Programs built by the Makefiles
+/bloom/dups
+/heaps/queue
+/huffman/encode
+/huffman/decode
+/infix2rpn/infix2rpn
+/insertion_sort/mysort
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
